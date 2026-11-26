@@ -1,0 +1,10 @@
+{"at": 1, "kind": "view_open", "id": "v1", "actor": "both"}
+{"at": 2, "kind": "edit", "id": "a1", "view": "v1", "sample": "S1", "report": null, "set": {"owner": "west", "state": "open"}}
+{"at": 3, "kind": "prepared_transfer", "id": "a2", "view": "v1", "edits": [{"sample": "S2", "report": "R20", "expected_revision": 4, "owner": "west"}, {"sample": "S1", "report": "R11", "expected_revision": null, "owner": "east"}]}
+{"at": 4, "kind": "reassign", "sample": "S2", "new_owner": "west", "revision": 5}
+{"at": 5, "kind": "commit", "id": "a2"}
+{"at": 6, "kind": "report", "sample": "S1", "report": "R13", "version": 4, "abnormal": false}
+{"at": 7, "kind": "view_open", "id": "v2", "actor": "both"}
+{"at": 8, "kind": "edit", "id": "close2", "view": "v2", "sample": "S2", "report": "R20", "set": {"state": "closed"}}
+{"at": 9, "kind": "restart"}
+{"at": 10, "kind": "replay", "id": "close2"}

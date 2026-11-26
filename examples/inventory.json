@@ -1,0 +1,67 @@
+{
+  "samples": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "reports": [
+    {
+      "sample": "S1",
+      "report": "R11",
+      "version": 3,
+      "abnormal": true
+    },
+    {
+      "sample": "S1",
+      "report": "R12",
+      "version": 3,
+      "abnormal": true
+    },
+    {
+      "sample": "S2",
+      "report": "R20",
+      "version": 8,
+      "abnormal": true
+    },
+    {
+      "sample": "S3",
+      "report": "R30",
+      "version": 2,
+      "abnormal": true
+    },
+    {
+      "sample": "S4",
+      "report": "R40",
+      "version": 1,
+      "abnormal": false
+    }
+  ],
+  "actions": [
+    {
+      "sample": "S2",
+      "owner": "east",
+      "state": "open",
+      "revision": 4
+    },
+    {
+      "sample": "S3",
+      "owner": "west",
+      "state": "open",
+      "revision": 2
+    }
+  ],
+  "capacity": {
+    "east": 1,
+    "west": 2
+  },
+  "roles": {
+    "both": [
+      "east",
+      "west"
+    ],
+    "east-desk": [
+      "east"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{"at": 1, "kind": "view_open", "id": "w1", "actor": "both"}
+{"at": 2, "kind": "prepared_transfer", "id": "new", "view": "w1", "edits": [{"sample": "S2", "report": "R20", "expected_revision": 4, "owner": "west"}, {"sample": "S1", "report": "R11", "expected_revision": null, "owner": "east"}]}
+{"at": 3, "kind": "commit", "id": "new"}
+{"at": 4, "kind": "view_open", "id": "w2", "actor": "east-desk"}
+{"at": 5, "kind": "edit", "id": "read-only", "view": "w2", "sample": "S2", "report": "R20", "set": {"abnormal": false}}
